@@ -1,0 +1,18 @@
+---
+version: 2
+
+registries:
+  docker-hardened:
+    type: "docker-registry"
+    url: "dhi.io"
+    replaces-base: true
+    username: ${{ vars.DOCKER_USERNAME }}
+    password: ${{ secrets.DOCKER_TOKEN }}
+
+updates:
+  - package-ecosystem: "docker"
+    directory: "/"
+    registries:
+      - "docker-hardened"
+    schedule:
+      interval: "weekly"
