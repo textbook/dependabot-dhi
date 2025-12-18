@@ -15,5 +15,4 @@ updates:
     registries:
       - "docker-hardened"
     schedule:
-      interval: "cron"
-      cronjob: "*/10 * * * *"
+      interval: "daily"
