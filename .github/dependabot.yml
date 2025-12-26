@@ -6,7 +6,7 @@ registries:
     type: "docker-registry"
     url: "dhi.io"
     replaces-base: true
-    username: ${{ vars.DOCKER_USERNAME }}
+    username: ${{ secrets.DOCKER_USERNAME }}
     password: ${{ secrets.DOCKER_TOKEN }}
 
 updates:
